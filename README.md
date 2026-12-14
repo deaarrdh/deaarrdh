@@ -38,6 +38,7 @@
 | 🔗 [icnd1-interconnexion-sites](https://github.com/deaarrdh/icnd1-interconnexion-sites) | Mission d'ingénieure réseau : interconnexion de 3 sites et sécurisation des accès (maquette GNS3) |
 | 🎨 [web-html-css-nocode](https://github.com/deaarrdh/web-html-css-nocode) | Site vitrine, landing page No-Code, formulaire accessible, refonte responsive, bases de JavaScript |
 | ⚙️ [algorithmique-csharp](https://github.com/deaarrdh/algorithmique-csharp) | Applications console C# : bibliothèque (POO), tri et recherche, gestion de stock avec fichier JSON |
+| 🛡️ [devsecops](https://github.com/deaarrdh/devsecops) | Modélisation des menaces : diagramme de flux, analyse STRIDE et contre-mesures testables avec OWASP Threat Dragon |
 | 🤝 [projets-de-groupe](https://github.com/deaarrdh/projets-de-groupe) | Ma partie dans 2 projets d'équipe : back-end Firebase d'un site web et gameplay d'un jeu Unity |
 
 ## 🎯 Ce que je recherche
